@@ -3,13 +3,13 @@
 Automated traffic monitoring for Singapore checkpoints (Tuas & Woodlands).
 
 ## Latest Capture
-- **Last Updated**: 2026-11-29T02:57:10.125767+08:00
+- **Last Updated**: 2026-11-29T03:08:22.546038+08:00
 - **Total Days Monitored**: 233
-- **Total Captures**: 6620
+- **Total Captures**: 6621
 
 ## Recent Captures
 
-- **2026-11-29**: 14 capture(s), 56 image(s)
+- **2026-11-29**: 15 capture(s), 60 image(s)
 - **2026-11-28**: 30 capture(s), 119 image(s)
 - **2026-11-27**: 28 capture(s), 112 image(s)
 - **2026-11-26**: 27 capture(s), 107 image(s)
