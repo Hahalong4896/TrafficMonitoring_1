@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-17T10:06:08.876315+08:00",
+  "date": "2026-12-17",
+  "time": "10-06-08",
+  "timezone": "Asia/Singapore (SGT)",
+  "cameras": [
+    {
+      "camera_id": "2701",
+      "location": "Unknown",
+      "filename": "camera_2701_2026-12-17_10-06-08.jpg",
+      "image_url": "https://dm-traffic-camera-itsc.s3.ap-southeast-1.amazonaws.com/2026-12-17/10-05/2701_1005_20261217020550_736F29.jpg?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEOH%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDmFwLXNvdXRoZWFzdC0xIkcwRQIgB0Zs%2BWfMv9m2t5ZdufaNYp7m0ZboJZLZLtfmtBEJt5YCIQDPZycxrofJGJXAUC09BbxKd%2FK6o91DmHWlhGx9%2Fsh5RyqTBAiq%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAQaDDM0MDY0NTM4MTMwNCIMRX7qNFfmtCwciNnyKucDqAuzJ6lnsdpwIske4yH7tYFPx3mTI0a3L9Ic0vch%2Ffs5R8Qt6%2F89%2B5zF9r%2BhxW32HPZmwuopFL5tLB2yrkUzuR3glcijTIeAW3fZqFKtchGjGWQHF99rKvmIru2u3o35ra3y6pSiXwJw6WvdVQ9X45aHvf0B4avBdkIJrftAfB9ctvLIdlQMnWaVgWujphXWJcl5UGfWezF9xv7KWLEHdIHQaFoXUry%2BmzLw0jFX93Uh5AHEPsokF5AzvziVVN6Z30wZMKd8DW9RMb8Ftlw8Uq5NGs8GxUcWn%2Ffb3hH8oCloSUQIhJ0VyGQLFFf1codVb0IjkasBX06XnpcxktWUvB%2B08TbytQcmuGLHbitRzzbB8px9dhqRVhYeog6gCLypVm9W%2B0tyhBdefnc3yTLZoO2oarNDsP7sQySUEhqXut33iJ8ZMkfoq6ezJYweGWP8k31KXWTPyRdlAFtUJFbIPLzV14BuMXqZwsPOS199eG9T09%2BamWYYhMjgiVH95Se%2BsF0cOugc8mqMe0sedVY3uwZFIHPlPwC71Eysv4gKjARajtw0lwTLChlfqznSZbG8I9lrwpW5LnZSghN%2BN24LBMtbfs6RDaEpZuwviacA%2Fy1IpD0w82Adb5A%2F3FefHtLr0ug7L3vlLTC72ozZBjqNAVfx20ttwrzxCOGJCDkUcRjTrCmmzu5Hog4BOvLxBaIuINLTw02jobjXfPP%2BQqrRXQzd5c0cmIZIm3c2Af1EZ6HlNncqKZYGBw%2BCayQSL08F4LPN7Gb1nYi9KuTTN9vTJy8SWon4CnTWRtyg8DpZecr0IaOlwf%2Fy1tmyAC%2FuoEfl55PvaEjfZZPf12CQYw%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261217T020550Z&X-Amz-SignedHeaders=host&X-Amz-Credential=ASIAU6UAMAS4C6UZZXFC%2F20261217%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Expires=900&X-Amz-Signature=ed964de5c09321c4f28179e99dd9f8725c798849ef46e21de7c7f56482b2e98f",
+      "latitude": 1.447023728,
+      "longitude": 103.7716543
+    },
+    {
+      "camera_id": "2702",
+      "location": "Unknown",
+      "filename": "camera_2702_2026-12-17_10-06-08.jpg",
+      "image_url": "https://dm-traffic-camera-itsc.s3.ap-southeast-1.amazonaws.com/2026-12-17/10-05/2702_1004_20261217020550_7144AC.jpg?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEOH%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDmFwLXNvdXRoZWFzdC0xIkcwRQIgB0Zs%2BWfMv9m2t5ZdufaNYp7m0ZboJZLZLtfmtBEJt5YCIQDPZycxrofJGJXAUC09BbxKd%2FK6o91DmHWlhGx9%2Fsh5RyqTBAiq%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAQaDDM0MDY0NTM4MTMwNCIMRX7qNFfmtCwciNnyKucDqAuzJ6lnsdpwIske4yH7tYFPx3mTI0a3L9Ic0vch%2Ffs5R8Qt6%2F89%2B5zF9r%2BhxW32HPZmwuopFL5tLB2yrkUzuR3glcijTIeAW3fZqFKtchGjGWQHF99rKvmIru2u3o35ra3y6pSiXwJw6WvdVQ9X45aHvf0B4avBdkIJrftAfB9ctvLIdlQMnWaVgWujphXWJcl5UGfWezF9xv7KWLEHdIHQaFoXUry%2BmzLw0jFX93Uh5AHEPsokF5AzvziVVN6Z30wZMKd8DW9RMb8Ftlw8Uq5NGs8GxUcWn%2Ffb3hH8oCloSUQIhJ0VyGQLFFf1codVb0IjkasBX06XnpcxktWUvB%2B08TbytQcmuGLHbitRzzbB8px9dhqRVhYeog6gCLypVm9W%2B0tyhBdefnc3yTLZoO2oarNDsP7sQySUEhqXut33iJ8ZMkfoq6ezJYweGWP8k31KXWTPyRdlAFtUJFbIPLzV14BuMXqZwsPOS199eG9T09%2BamWYYhMjgiVH95Se%2BsF0cOugc8mqMe0sedVY3uwZFIHPlPwC71Eysv4gKjARajtw0lwTLChlfqznSZbG8I9lrwpW5LnZSghN%2BN24LBMtbfs6RDaEpZuwviacA%2Fy1IpD0w82Adb5A%2F3FefHtLr0ug7L3vlLTC72ozZBjqNAVfx20ttwrzxCOGJCDkUcRjTrCmmzu5Hog4BOvLxBaIuINLTw02jobjXfPP%2BQqrRXQzd5c0cmIZIm3c2Af1EZ6HlNncqKZYGBw%2BCayQSL08F4LPN7Gb1nYi9KuTTN9vTJy8SWon4CnTWRtyg8DpZecr0IaOlwf%2Fy1tmyAC%2FuoEfl55PvaEjfZZPf12CQYw%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261217T020550Z&X-Amz-SignedHeaders=host&X-Amz-Credential=ASIAU6UAMAS4C6UZZXFC%2F20261217%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Expires=900&X-Amz-Signature=460ca7047e884d230abb8c5d0d2857ca41bbfa4bb47ba45a3b7f34358233e3d7",
+      "latitude": 1.445554109,
+      "longitude": 103.7683397
+    },
+    {
+      "camera_id": "4703",
+      "location": "Unknown",
+      "filename": "camera_4703_2026-12-17_10-06-08.jpg",
+      "image_url": "https://dm-traffic-camera-itsc.s3.ap-southeast-1.amazonaws.com/2026-12-17/10-05/4703_1005_20261217020551_6673AE.jpg?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEOH%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDmFwLXNvdXRoZWFzdC0xIkcwRQIgB0Zs%2BWfMv9m2t5ZdufaNYp7m0ZboJZLZLtfmtBEJt5YCIQDPZycxrofJGJXAUC09BbxKd%2FK6o91DmHWlhGx9%2Fsh5RyqTBAiq%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAQaDDM0MDY0NTM4MTMwNCIMRX7qNFfmtCwciNnyKucDqAuzJ6lnsdpwIske4yH7tYFPx3mTI0a3L9Ic0vch%2Ffs5R8Qt6%2F89%2B5zF9r%2BhxW32HPZmwuopFL5tLB2yrkUzuR3glcijTIeAW3fZqFKtchGjGWQHF99rKvmIru2u3o35ra3y6pSiXwJw6WvdVQ9X45aHvf0B4avBdkIJrftAfB9ctvLIdlQMnWaVgWujphXWJcl5UGfWezF9xv7KWLEHdIHQaFoXUry%2BmzLw0jFX93Uh5AHEPsokF5AzvziVVN6Z30wZMKd8DW9RMb8Ftlw8Uq5NGs8GxUcWn%2Ffb3hH8oCloSUQIhJ0VyGQLFFf1codVb0IjkasBX06XnpcxktWUvB%2B08TbytQcmuGLHbitRzzbB8px9dhqRVhYeog6gCLypVm9W%2B0tyhBdefnc3yTLZoO2oarNDsP7sQySUEhqXut33iJ8ZMkfoq6ezJYweGWP8k31KXWTPyRdlAFtUJFbIPLzV14BuMXqZwsPOS199eG9T09%2BamWYYhMjgiVH95Se%2BsF0cOugc8mqMe0sedVY3uwZFIHPlPwC71Eysv4gKjARajtw0lwTLChlfqznSZbG8I9lrwpW5LnZSghN%2BN24LBMtbfs6RDaEpZuwviacA%2Fy1IpD0w82Adb5A%2F3FefHtLr0ug7L3vlLTC72ozZBjqNAVfx20ttwrzxCOGJCDkUcRjTrCmmzu5Hog4BOvLxBaIuINLTw02jobjXfPP%2BQqrRXQzd5c0cmIZIm3c2Af1EZ6HlNncqKZYGBw%2BCayQSL08F4LPN7Gb1nYi9KuTTN9vTJy8SWon4CnTWRtyg8DpZecr0IaOlwf%2Fy1tmyAC%2FuoEfl55PvaEjfZZPf12CQYw%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261217T020551Z&X-Amz-SignedHeaders=host&X-Amz-Credential=ASIAU6UAMAS4C6UZZXFC%2F20261217%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Expires=900&X-Amz-Signature=e6468360ecc9a6848c86f0ddd400eb18a0c8a59e03e988c7f3f602af33978348",
+      "latitude": 1.348697862,
+      "longitude": 103.6350413
+    },
+    {
+      "camera_id": "4713",
+      "location": "Unknown",
+      "filename": "camera_4713_2026-12-17_10-06-08.jpg",
+      "image_url": "https://dm-traffic-camera-itsc.s3.ap-southeast-1.amazonaws.com/2026-12-17/10-05/4713_1004_20261217020550_AAFE49.jpg?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEOH%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDmFwLXNvdXRoZWFzdC0xIkcwRQIgB0Zs%2BWfMv9m2t5ZdufaNYp7m0ZboJZLZLtfmtBEJt5YCIQDPZycxrofJGJXAUC09BbxKd%2FK6o91DmHWlhGx9%2Fsh5RyqTBAiq%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAQaDDM0MDY0NTM4MTMwNCIMRX7qNFfmtCwciNnyKucDqAuzJ6lnsdpwIske4yH7tYFPx3mTI0a3L9Ic0vch%2Ffs5R8Qt6%2F89%2B5zF9r%2BhxW32HPZmwuopFL5tLB2yrkUzuR3glcijTIeAW3fZqFKtchGjGWQHF99rKvmIru2u3o35ra3y6pSiXwJw6WvdVQ9X45aHvf0B4avBdkIJrftAfB9ctvLIdlQMnWaVgWujphXWJcl5UGfWezF9xv7KWLEHdIHQaFoXUry%2BmzLw0jFX93Uh5AHEPsokF5AzvziVVN6Z30wZMKd8DW9RMb8Ftlw8Uq5NGs8GxUcWn%2Ffb3hH8oCloSUQIhJ0VyGQLFFf1codVb0IjkasBX06XnpcxktWUvB%2B08TbytQcmuGLHbitRzzbB8px9dhqRVhYeog6gCLypVm9W%2B0tyhBdefnc3yTLZoO2oarNDsP7sQySUEhqXut33iJ8ZMkfoq6ezJYweGWP8k31KXWTPyRdlAFtUJFbIPLzV14BuMXqZwsPOS199eG9T09%2BamWYYhMjgiVH95Se%2BsF0cOugc8mqMe0sedVY3uwZFIHPlPwC71Eysv4gKjARajtw0lwTLChlfqznSZbG8I9lrwpW5LnZSghN%2BN24LBMtbfs6RDaEpZuwviacA%2Fy1IpD0w82Adb5A%2F3FefHtLr0ug7L3vlLTC72ozZBjqNAVfx20ttwrzxCOGJCDkUcRjTrCmmzu5Hog4BOvLxBaIuINLTw02jobjXfPP%2BQqrRXQzd5c0cmIZIm3c2Af1EZ6HlNncqKZYGBw%2BCayQSL08F4LPN7Gb1nYi9KuTTN9vTJy8SWon4CnTWRtyg8DpZecr0IaOlwf%2Fy1tmyAC%2FuoEfl55PvaEjfZZPf12CQYw%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261217T020550Z&X-Amz-SignedHeaders=host&X-Amz-Credential=ASIAU6UAMAS4C6UZZXFC%2F20261217%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Expires=900&X-Amz-Signature=466a4f10838fb4c8c9513ecaded908064186ce5f6115f624f89cb90f2acb393e",
+      "latitude": 1.347645829,
+      "longitude": 103.6366955
+    }
+  ]
+}
